@@ -40,7 +40,10 @@ You run the program, then use a menu system to:
 ## About me
 
 I’m a Computer Science student currently learning C++ and game development.  
-This project is part of my journey toward building gameplay systems.
+This project is part of my journey toward understanding how gameplay systems are built.
+
+I’m focusing on improving my skills in C++ and building more game related projects step by step.
+
 
 ## Note:
 
