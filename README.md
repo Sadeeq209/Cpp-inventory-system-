@@ -37,13 +37,6 @@ You run the program, then use a menu system to:
 * Equip weapons
 * Save or load progress
 
-## Future ideas
-
-* Add armor system
-* Add enemy battles
-* Add item stats like damage
-* Turn it into a simple graphical game later
-
 ## About me
 
 I’m a Computer Science student currently learning C++ and game development.  
